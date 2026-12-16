@@ -1,0 +1,522 @@
+{
+  "project": "jox-burger",
+  "generatedAt": "2026-12-16",
+  "howToImport": "Import from admin.html -> tab \"الإعدادات\" -> \"استيراد المنيو الأساسي\", or add each document by hand in Firebase Console. Document IDs are fixed so importing twice overwrites instead of duplicating.",
+  "settings": {
+    "id": "restaurant",
+    "name": "JoX Burger",
+    "whatsapp": "201004867980",
+    "openHour": 16,
+    "closeHour": 4,
+    "address": "جمال عبد الناصر، حدائق حلوان، القاهرة ١١٧٢٨",
+    "tagline": "Real Burgers Real Taste"
+  },
+  "categories": [
+    {
+      "id": "beef",
+      "name": "برجر لحوم",
+      "emoji": "burger",
+      "order": 1,
+      "available": true
+    },
+    {
+      "id": "chicken",
+      "name": "برجر فراخ",
+      "emoji": "chicken",
+      "order": 2,
+      "available": true
+    },
+    {
+      "id": "hawawshi",
+      "name": "حواشي",
+      "emoji": "hawawshi",
+      "order": 3,
+      "available": true
+    },
+    {
+      "id": "extras",
+      "name": "إضافات",
+      "emoji": "sauce",
+      "order": 4,
+      "available": true
+    },
+    {
+      "id": "fries",
+      "name": "بطاطس",
+      "emoji": "fries",
+      "order": 5,
+      "available": true
+    }
+  ],
+  "items": [
+    {
+      "id": "beef-01",
+      "catId": "beef",
+      "name": "JoX Classic Burger",
+      "desc": "قطعة لحم مشوية على الفحم، مع بصل، صوص البيت تشيلي، كاتشب وخيار مخلل، مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "beef|0",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 130
+        },
+        {
+          "label": "دبل",
+          "price": 200
+        },
+        {
+          "label": "تريبل",
+          "price": 270
+        }
+      ],
+      "available": true,
+      "order": 1
+    },
+    {
+      "id": "beef-02",
+      "catId": "beef",
+      "name": "BBQ Burger",
+      "desc": "قطعة لحم مشوية على الفحم، مع بصل، صوص البيت تشيلي، صوص الباربيكيو، شريحة تركي مدخن، ويقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "beef|1",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 145
+        },
+        {
+          "label": "دبل",
+          "price": 215
+        },
+        {
+          "label": "تريبل",
+          "price": 285
+        }
+      ],
+      "available": true,
+      "order": 2
+    },
+    {
+      "id": "beef-03",
+      "catId": "beef",
+      "name": "Cheese Monster Burger",
+      "desc": "",
+      "imgKey": "beef|2",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 160
+        },
+        {
+          "label": "دبل",
+          "price": 240
+        }
+      ],
+      "available": true,
+      "order": 3
+    },
+    {
+      "id": "beef-04",
+      "catId": "beef",
+      "name": "مشروم مشوي على الفحم",
+      "desc": "قطعة لحم مشوية على الفحم، مع بصل، صوص البيت تشيلي، صوص الجبنة الشيدر، مع تركي مدخن، مع مشروم مشوي على الفحم، ويقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "beef|3",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 165
+        },
+        {
+          "label": "دبل",
+          "price": 245
+        }
+      ],
+      "available": true,
+      "order": 4
+    },
+    {
+      "id": "beef-05",
+      "catId": "beef",
+      "name": "Ranch Burger",
+      "desc": "قطعة لحم مشوية على الفحم، صوص البيت تشيلي، صوص الرانش، والتركي المدخن، يقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "beef|4",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 150
+        },
+        {
+          "label": "دبل",
+          "price": 220
+        }
+      ],
+      "available": true,
+      "order": 5
+    },
+    {
+      "id": "chicken-01",
+      "catId": "chicken",
+      "name": "البرجر ميكس",
+      "desc": "",
+      "imgKey": "chicken|0",
+      "variants": [
+        {
+          "label": "",
+          "price": 250
+        }
+      ],
+      "available": true,
+      "order": 1
+    },
+    {
+      "id": "chicken-02",
+      "catId": "chicken",
+      "name": "كلاسيك تشيكن",
+      "desc": "قطعة فرايد تشيكن مع خس وبصل، كاتشب، ويقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "chicken|1",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 120
+        },
+        {
+          "label": "دبل",
+          "price": 185
+        }
+      ],
+      "available": true,
+      "order": 2
+    },
+    {
+      "id": "chicken-03",
+      "catId": "chicken",
+      "name": "BBQ Chicken",
+      "desc": "قطعة فرايد تشيكن مع خس وبصل، صوص باربيكيو، وشريحة تركي مدخن، يقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "chicken|2",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 140
+        },
+        {
+          "label": "دبل",
+          "price": 205
+        }
+      ],
+      "available": true,
+      "order": 3
+    },
+    {
+      "id": "chicken-04",
+      "catId": "chicken",
+      "name": "Cheese Chicken",
+      "desc": "قطعة فرايد تشيكن مع خس وبصل، وجبنة شيدر، وأصابع موتزاريلا، ويقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "chicken|3",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 150
+        },
+        {
+          "label": "دبل",
+          "price": 215
+        }
+      ],
+      "available": true,
+      "order": 4
+    },
+    {
+      "id": "chicken-05",
+      "catId": "chicken",
+      "name": "JoX Chicken",
+      "desc": "قطعة فرايد مشوية على الفحم، خس وبصل، جبنة شيدر، تركي مدخن، يقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "chicken|4",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 150
+        },
+        {
+          "label": "دبل",
+          "price": 215
+        }
+      ],
+      "available": true,
+      "order": 5
+    },
+    {
+      "id": "chicken-06",
+      "catId": "chicken",
+      "name": "Ranch Chicken",
+      "desc": "قطعة فرايد تشيكن، خس وبصل، صوص الرانش مع تركي مدخن، يقدم مع بطاطس متبل بالتوابل الجوكس الخاصة",
+      "imgKey": "chicken|5",
+      "variants": [
+        {
+          "label": "سنجل",
+          "price": 140
+        },
+        {
+          "label": "دبل",
+          "price": 205
+        }
+      ],
+      "available": true,
+      "order": 6
+    },
+    {
+      "id": "hawawshi-01",
+      "catId": "hawawshi",
+      "name": "حواشي بلدي كلاسيك",
+      "desc": "",
+      "imgKey": "hawawshi|0",
+      "variants": [
+        {
+          "label": "",
+          "price": 50
+        }
+      ],
+      "available": true,
+      "order": 1
+    },
+    {
+      "id": "hawawshi-02",
+      "catId": "hawawshi",
+      "name": "حواشي جبنة",
+      "desc": "",
+      "imgKey": "hawawshi|1",
+      "variants": [
+        {
+          "label": "",
+          "price": 70
+        }
+      ],
+      "available": true,
+      "order": 2
+    },
+    {
+      "id": "hawawshi-03",
+      "catId": "hawawshi",
+      "name": "حواشي مكس لحمة وفراخ",
+      "desc": "",
+      "imgKey": "hawawshi|2",
+      "variants": [
+        {
+          "label": "",
+          "price": 75
+        }
+      ],
+      "available": true,
+      "order": 3
+    },
+    {
+      "id": "hawawshi-04",
+      "catId": "hawawshi",
+      "name": "حواشي مكس لحمة وفراخ وجبنة",
+      "desc": "",
+      "imgKey": "hawawshi|3",
+      "variants": [
+        {
+          "label": "",
+          "price": 90
+        }
+      ],
+      "available": true,
+      "order": 4
+    },
+    {
+      "id": "extras-01",
+      "catId": "extras",
+      "name": "هالبينو",
+      "desc": "",
+      "imgKey": "extras|0",
+      "variants": [
+        {
+          "label": "",
+          "price": 10
+        }
+      ],
+      "available": true,
+      "order": 1
+    },
+    {
+      "id": "extras-02",
+      "catId": "extras",
+      "name": "صوص الشيدر",
+      "desc": "",
+      "imgKey": "extras|1",
+      "variants": [
+        {
+          "label": "",
+          "price": 20
+        }
+      ],
+      "available": true,
+      "order": 2
+    },
+    {
+      "id": "extras-03",
+      "catId": "extras",
+      "name": "صوص الباربيكيو",
+      "desc": "",
+      "imgKey": "extras|2",
+      "variants": [
+        {
+          "label": "",
+          "price": 15
+        }
+      ],
+      "available": true,
+      "order": 3
+    },
+    {
+      "id": "extras-04",
+      "catId": "extras",
+      "name": "أصابع موتزاريلا 2 قطعة",
+      "desc": "",
+      "imgKey": "extras|3",
+      "variants": [
+        {
+          "label": "",
+          "price": 20
+        }
+      ],
+      "available": true,
+      "order": 4
+    },
+    {
+      "id": "extras-05",
+      "catId": "extras",
+      "name": "جبنة موتزاريلا",
+      "desc": "",
+      "imgKey": "extras|4",
+      "variants": [
+        {
+          "label": "",
+          "price": 20
+        }
+      ],
+      "available": true,
+      "order": 5
+    },
+    {
+      "id": "extras-06",
+      "catId": "extras",
+      "name": "بيبي",
+      "desc": "",
+      "imgKey": "extras|5",
+      "variants": [
+        {
+          "label": "",
+          "price": 20
+        }
+      ],
+      "available": true,
+      "order": 6
+    },
+    {
+      "id": "extras-07",
+      "catId": "extras",
+      "name": "سمان اب",
+      "desc": "",
+      "imgKey": "extras|6",
+      "variants": [
+        {
+          "label": "",
+          "price": 20
+        }
+      ],
+      "available": true,
+      "order": 7
+    },
+    {
+      "id": "fries-01",
+      "catId": "fries",
+      "name": "بطاطس",
+      "desc": "",
+      "imgKey": "fries|0",
+      "variants": [
+        {
+          "label": "",
+          "price": 50
+        }
+      ],
+      "available": true,
+      "order": 1
+    },
+    {
+      "id": "fries-02",
+      "catId": "fries",
+      "name": "بطاطس بالجبنة",
+      "desc": "",
+      "imgKey": "fries|1",
+      "variants": [
+        {
+          "label": "",
+          "price": 70
+        }
+      ],
+      "available": true,
+      "order": 2
+    },
+    {
+      "id": "fries-03",
+      "catId": "fries",
+      "name": "بطاطس بالجبنة والهالبينو",
+      "desc": "",
+      "imgKey": "fries|2",
+      "variants": [
+        {
+          "label": "",
+          "price": 75
+        }
+      ],
+      "available": true,
+      "order": 3
+    },
+    {
+      "id": "fries-04",
+      "catId": "fries",
+      "name": "بطاطس كريبسي",
+      "desc": "",
+      "imgKey": "fries|3",
+      "variants": [
+        {
+          "label": "",
+          "price": 75
+        }
+      ],
+      "available": true,
+      "order": 4
+    },
+    {
+      "id": "fries-05",
+      "catId": "fries",
+      "name": "بطاطس بقطع الفراخ الكريبسي مع صوص الباربيكيو",
+      "desc": "",
+      "imgKey": "fries|4",
+      "variants": [
+        {
+          "label": "",
+          "price": 85
+        }
+      ],
+      "available": true,
+      "order": 5
+    },
+    {
+      "id": "fries-06",
+      "catId": "fries",
+      "name": "بطاطس بقطع الفراخ الكريبسي مع الجبنة الشيدر",
+      "desc": "",
+      "imgKey": "fries|5",
+      "variants": [
+        {
+          "label": "",
+          "price": 100
+        }
+      ],
+      "available": true,
+      "order": 6
+    }
+  ],
+  "offers": []
+}
